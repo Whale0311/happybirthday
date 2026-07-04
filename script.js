@@ -77,11 +77,11 @@ document.addEventListener("DOMContentLoaded", () => {
             // --- THÊM HIỆU ỨNG GÕ CHỮ ---
             const fullText = "Nhớ nhắm mắt ước một điều nha! ✨";
             let charIndex = 0;
-            garySpeech.innerText = ""; // Đảm bảo làm rỗng trước khi gõ
+            garySpeech.textContent = ""; // Đảm bảo làm rỗng trước khi gõ
             
             const typeWriter = setInterval(() => {
                 if (charIndex < fullText.length) {
-                    garySpeech.innerText += fullText.charAt(charIndex);
+                    garySpeech.textContent = fullText.substring(0, charIndex + 1);
                     charIndex++;
                 } else {
                     clearInterval(typeWriter); // Gõ xong thì dừng
