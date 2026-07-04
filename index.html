@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Banhkhuc!</title>
+    <link rel="icon" href="data:,">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="confetti.js"></script>
+</head>
+<body>
+    <audio id="bgMusic" src="assets/happy-birthday-song.mp3"></audio>
+    
+    <section id="page-1" class="page active">
+        <div class="envelope-container">
+            <h1 class="title">Happy Birthday Banhkhuc!</h1>
+            <div class="envelope">
+                <div class="seal" id="seal-btn">
+                    <img src="assets/envelope.png" alt="Nhấn để mở" width="350">
+                    <p class="envelope-text"> Cậu mở ra điiiii! 🥰</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-2" class="page hidden">
+        <div class="cake-scene">
+            <div id="fireflies-container" class="hide-item">
+                <div class="firefly" style="left: 20%; animation-duration: 4s; animation-delay: 0s;"></div>
+                <div class="firefly" style="left: 50%; animation-duration: 5s; animation-delay: 1s;"></div>
+                <div class="firefly" style="left: 80%; animation-duration: 3.5s; animation-delay: 0.5s;"></div>
+                <div class="firefly" style="left: 35%; animation-duration: 4.5s; animation-delay: 2s;"></div>
+                <div class="firefly" style="left: 65%; animation-duration: 6s; animation-delay: 1.5s;"></div>
+            </div>
+            <div class="text-space">
+                <h1 id="fireworks-text" class="hide-item">HAPPY BIRTHDAY TO YOU!</h1>
+            </div>
+
+            <div class="scene-wrapper">
+                
+                <div class="cake" id="whole-cake">
+                    <div class="candles" id="candle-layer">
+                        <div class="candle candle-pink"><div class="flame"></div></div>
+                        <div class="candle candle-yellow"><div class="flame"></div></div>
+                        <div class="candle candle-blue"><div class="flame"></div></div>
+                    </div>
+                    
+                    <div class="icing" id="icing-layer">
+                        <div class="icing-top"></div>
+                        <div class="drips">
+                            <div class="drip drip1"></div>
+                            <div class="drip drip2"></div>
+                            <div class="drip drip3"></div>
+                            <div class="drip drip4"></div>
+                            <div class="drip drip5"></div>
+                            <div class="drip drip6"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="sponge-container">
+                        <div class="cake-layer layer1" id="layer1"></div>
+                        <div class="cake-layer layer2" id="layer2"></div>
+                        <div class="cake-layer layer3" id="layer3"></div>
+                        
+                        <div class="face hide-item" id="cake-face">
+                            <div class="eye left-eye"></div>
+                            <div class="eye right-eye"></div>
+                            <div class="mouth"></div>
+                        </div>
+
+                        <div class="sprinkles-container hide-item" id="cake-sprinkles">
+                            <div class="sp" style="background:#ff4757; top:15px; left:30px; transform:rotate(30deg)"></div>
+                            <div class="sp" style="background:#3742fa; top:45px; left:80px; transform:rotate(-45deg)"></div>
+                            <div class="sp" style="background:#2ed573; top:85px; left:50px; transform:rotate(15deg)"></div>
+                            <div class="sp" style="background:#1e90ff; top:25px; left:160px; transform:rotate(60deg)"></div>
+                            <div class="sp" style="background:#ff4757; top:65px; left:210px; transform:rotate(-20deg)"></div>
+                            <div class="sp" style="background:#ff9f43; top:95px; left:260px; transform:rotate(40deg)"></div>
+                            <div class="sp" style="background:#9b59b6; top:20px; left:290px; transform:rotate(-10deg)"></div>
+                            <div class="sp" style="background:#ffffff; top:80px; left:140px; transform:rotate(80deg)"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="npc-container">
+                    <div class="speech-bubble" id="gary-speech">Cậu ước chưa đấy! ✨</div>
+                    <img src="assets/gary-zootopia.png" id="gary-img" class="hide-item npc-character" alt="Gary">
+                </div>
+
+            </div>
+            
+            <p id="instruction" class="hide-item"></p>
+            <button id="blow-btn" class="hide-item">Thổi nến 💨</button>
+
+        </div>
+    </section>
+
+    <section id="page-3" class="page hidden">
+        <div class="decorations">
+            <div class="float-item" style="top: 15%; left: 20%;">✨</div>
+            <div class="float-item" style="top: 25%; right: 25%;">❤️</div>
+            <div class="float-item" style="bottom: 25%; left: 25%;">🌸</div>
+            <div class="float-item" style="bottom: 20%; right: 20%;">💖</div>
+            <div class="float-item" style="top: 40%; left: 10%;">🎉</div>
+            <div class="float-item" style="top: 50%; right: 15%;">🎁</div>
+        </div>
+
+        <h2 class="title" style="color: #d81b60; margin-bottom: 70px; font-size: 4.5rem; z-index: 2;">These are for you</h2>
+        
+        <div class="options-container">
+            <div class="option-card" id="message-opt">
+                <div class="icon-box"><img src="assets/message-icon.png" alt="Message"></div>
+                <p class="option-text">Message</p>
+            </div>
+            
+            <div class="option-card" id="gift-opt">
+                <div class="icon-box"><img src="assets/gift-icon.png" alt="Gift"></div>
+                <p class="option-text">Gift</p>
+            </div>
+        </div>
+
+        <div id="message-modal" class="modal hide-item">
+            <div class="modal-content lined-paper">
+                <div class="close-btn-red" id="close-msg">✖</div>
+                <p style="margin-top: 10px;">Dự định năm 2026 của cậu là gì?</p>
+                <p>Nếu đọc được thì ghi điều ước vào đây nha.</p>
+                <p>...</p>
+                <p>...</p>
+                <div style="text-align: right; color: #ff4757; font-family: 'Dancing Script'; font-size: 1.8rem; margin-top: 20px;">
+                    From: 3W_8Letters
+                </div>
+            </div>
+        </div>
+
+        <div id="gift-modal" class="modal hide-item">
+            <div class="modal-content" style="text-align: center; background: transparent; box-shadow: none;">
+                
+                <div class="wheel-container">
+                    <div class="close-btn-red" id="close-gift" style="top: -20px; right: -20px; z-index: 20;">✖</div>
+                    <div class="wheel-pointer-right"></div>
+                    
+                    <div class="wheel" id="wheel" title="Nhấn vào vòng quay để thử vận may!">
+                        <div class="gift-img-wrapper g1"><img src="assets/quatang1.png" alt="Bánh"></div>
+                        <div class="gift-img-wrapper g2"><img src="assets/quatang2.png" alt="Gấu"></div>
+                        <div class="gift-img-wrapper g3"><img src="assets/quatang3.png" alt="Bookmark"></div>
+                        <div class="gift-img-wrapper g4"><span style="font-size: 3.5rem; font-weight: 900; color: white; text-shadow: 2px 2px 5px rgba(0,0,0,0.3);">?</span></div>
+                    </div>
+
+                    <div class="wheel-center-white"></div>
+                </div>
+                
+                <div id="gift-result-box" class="hide-item">
+                    <img id="result-img" src="" alt="Quà" style="display: none; width: 120px; height: 120px; object-fit: cover; border-radius: 10px; margin: 0 auto 10px auto; border: 3px solid #ff6b81;">
+                    <p id="gift-result"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
