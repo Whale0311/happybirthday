@@ -72,10 +72,10 @@ document.addEventListener("DOMContentLoaded", () => {
     blowBtn.addEventListener("click", () => {
         if (blowClicks === 0) {
             garySpeech.classList.add("show-bubble");
-            blowBtn.innerText = "Chúc điều ước của cậu thành hiện thực! 💨"; 
+            blowBtn.innerText = "Chúc điều ước của cậu thành hiện thực!"; 
             blowClicks++; 
             // --- THÊM HIỆU ỨNG GÕ CHỮ ---
-            const fullText = "Nhớ nhắm mắt ước một điều nha! ✨";
+            const fullText = "Nhớ nhắm mắt ước một điều nha!";
             let charIndex = 0;
             garySpeech.textContent = ""; // Đảm bảo làm rỗng trước khi gõ
             
